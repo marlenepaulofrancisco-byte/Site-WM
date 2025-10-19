@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whatsapp Marlene</title>
+    <link rel="shortcut icon" href="img/whatsapp2.png" type="image/x-icon">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+    <div id="menu_container">
+
+        <menu>
+            <ul class="lista">
+                <li>
+                    <img src="img/comment.png" alt="" width="25px" height="25px">
+                </li>
+                <li>
+                    <img src="img/status.png" alt="" width="25px" height="25px">
+                </li>
+                <li>
+                    <img src="img/chat.png" alt="" width="25px" height="25px">
+                </li>
+                <li>
+                    <img src="img/group.png" alt="" width="25px" height="25px">
+                </li>
+            </ul>
+
+            <ul class="lista">
+                <li>
+                    <img src="img/setting.png" alt="" width="25px" height="25px">
+                </li>
+                <li>
+                    <div id="user"></div>
+                </li>
+            </ul>
+        </menu>
+
+        <div id="msg_displayer">
+
+            <div class="first">
+                <div class="one">
+                    <img src="img/wh.PNG" alt="" style="background-color: black;">
+                </div>
+
+                <div class="second">
+                    <img src="img/message.png" alt="" width="25px" height="25px">
+                    <img src="img/dots.png" alt="" width="25px" height="25px">
+                </div>
+            </div>
+
+            <div id="pesquisar">
+                <img src="img/search.png" alt="" width="25px" height="25px">
+                <input type="text" name="" id="" placeholder="Procurar ou criar uma nova conversa">
+            </div>
+
+            <div id="categorias">
+                <ul>
+                    <li>Tudo</li>
+                    <li>Não lidas</li>
+                    <li>Favoritos</li>
+                    <li>Grupos</li>
+                </ul>
+            </div>
+
+            <div id="notifica_container">
+                <div id="notifica">
+                    <div class="um">
+                        <img src="img/notifica.PNG" alt="">
+                        <p>As notificações de mensagens estão desativadas. <span>Ativar</span></p>
+                    </div>
+                    <img src="img/close.png" alt="" width="20px" height="20px" class="close">
+                </div>
+            </div>
+
+            <div id="mensagens">
+                <div class="mensagens_container">
+
+                    <div class="msg" onclick="mensagem()">
+                        <div class="un">
+                            <div class="bolinha"></div>
+                            <div class="corpo">
+                                <p>Joveth</p>
+                                <p>Você é a delegada da turma</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="msg" onclick="mensagem()">
+                        <div class="un">
+                            <div class="bolinha"></div>
+                            <div class="corpo">
+                                <p>Luzolo Domingos</p>
+                                <p>Filho</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="msg" onclick="mensagem()">
+                        <div class="un">
+                            <div class="bolinha"></div>
+                            <div class="corpo">
+                                <p>Nguengo Maria</p>
+                                <p>Filho</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="msg" onclick="mensagem()">
+                        <div class="un">
+                            <div class="bolinha"></div>
+                            <div class="corpo">
+                                <p>Bolsistas ANEP</p>
+                                <p>mensagem</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="msg" onclick="mensagem()">
+                        <div class="un">
+                            <div class="bolinha"></div>
+                            <div class="corpo">
+                                <p>Getinho</p>
+                                <p>Aqui vai um exemplo</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="msg" onclick="mensagem()">
+                        <div class="un">
+                            <div class="bolinha"></div>
+                            <div class="corpo">
+                                <p>Adélio Neto Luís</p>
+                                <p>Google Meet</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="bloco2">
+
+        <div id="container">
+
+
+            <img src="img/img_fundo.PNG" alt="" width="600" height="280">
+
+            <div class="paragrafos">
+                <p class="um">Descarregar o Whatsapp para <br> Windows</p>
+                <p class="dois">Descarregue a aplicação para Windows para fazer chamadas, partilhar o ecrã <br> e ter
+                    uma experiência mais rápida.</p>
+            </div>
+            <input type="button" value="Descarregar">
+
+            <div class="encri">
+                <img src="img/lock.png" alt="" width="25" height="25">
+                <p>As suas mensagens pessoais são encriptadas ponto a ponto</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="bloco3">
+        <div class="info">
+            <div class="bolinha"></div>
+            <div class="nome">
+
+            </div>
+            <div class="outro">
+                <img src="img/search.png" alt="" width="25" height="25">
+                <img src="img/dots.png" alt="" width="25" height="25">
+            </div>
+        </div>
+
+        <div class="caixa_msg">
+
+            <div class="mensagens">
+                <div class="balao" id="chat">
+
+                </div>
+            </div>
+        </div>
+
+        <div class="bloco_msgcont">
+            <div class="bloco_msg">
+
+                <div class="icone1">
+                    <img src="img/plus.png" alt="" width="25" height="25">
+                    <img src="img/sticker.png" alt="" width="25" height="25">
+                    <input type="text" name="" id="mensagem" placeholder="Escrever mensagem">
+                </div>
+
+
+
+                <div class="icone2">
+                    <img src="img/send.png" alt="" width="25" height="25" onclick="enviar()" id="env">
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <script src="acao.js"></script>
+</body>
+
+
+</html>
